@@ -1,0 +1,20 @@
+{
+    "name": "My Tech Basket",
+    "stocks": [
+        {
+            "symbol": "AAPL",
+            "exchange": "NASDAQ",
+            "weight": 0.3333333333333333
+        },
+        {
+            "symbol": "GOOGL",
+            "exchange": "NASDAQ",
+            "weight": 0.3333333333333333
+        },
+        {
+            "symbol": "MSFT",
+            "exchange": "NASDAQ",
+            "weight": 0.3333333333333333
+        }
+    ]
+}

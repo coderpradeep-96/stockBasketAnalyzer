@@ -1,0 +1,15 @@
+{
+    "name": "My Custom Basket",
+    "stocks": [
+        {
+            "symbol": "AAPL",
+            "exchange": "NASDAQ",
+            "weight": 0.7
+        },
+        {
+            "symbol": "GOOGL",
+            "exchange": "NASDAQ",
+            "weight": 0.3
+        }
+    ]
+}
